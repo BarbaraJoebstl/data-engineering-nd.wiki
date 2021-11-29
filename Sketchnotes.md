@@ -5,3 +5,4 @@
 ![sketchnote_relational_data_model](https://user-images.githubusercontent.com/6280553/143913839-c442c000-89da-4731-8b17-2ceb7b3cafad.jpg)
 
 # Non Relational Data Model
+![sketchnote_non_relational_data_model](https://user-images.githubusercontent.com/6280553/143914020-99003334-73eb-41b6-8b43-243b28e20ebf.jpg)

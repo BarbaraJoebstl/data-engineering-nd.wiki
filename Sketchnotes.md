@@ -6,3 +6,9 @@
 
 # Non Relational Data Model
 ![sketchnote_non_relational_data_model](https://user-images.githubusercontent.com/6280553/143914020-99003334-73eb-41b6-8b43-243b28e20ebf.jpg)
+
+# What is a data warehouse
+
+# cloud data warehouse architectures
+
+# OLAP cubes

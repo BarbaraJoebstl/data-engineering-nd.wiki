@@ -12,3 +12,4 @@
 # cloud data warehouse architectures
 
 # OLAP cubes
+![IMG_3974](https://user-images.githubusercontent.com/6280553/145439081-7c42b922-7816-4c46-ab87-e0ec45a015b2.jpg)

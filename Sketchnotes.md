@@ -9,7 +9,8 @@
 
 # What is a data warehouse
 
-# cloud data warehouse architectures
+# Cloud data warehouse architectures
+![IMG_3975](https://user-images.githubusercontent.com/6280553/145440323-c2a73a8d-ac99-4f1c-a4cd-81ad93411a64.jpg)
 
 # OLAP cubes
 ![IMG_3974](https://user-images.githubusercontent.com/6280553/145439081-7c42b922-7816-4c46-ab87-e0ec45a015b2.jpg)

@@ -8,6 +8,7 @@
 ![sketchnote_non_relational_data_model](https://user-images.githubusercontent.com/6280553/143914020-99003334-73eb-41b6-8b43-243b28e20ebf.jpg)
 
 # What is a data warehouse
+![IMG_3976](https://user-images.githubusercontent.com/6280553/145440452-eef75632-eefc-486e-b088-d23f713e96b8.jpg)
 
 # Cloud data warehouse architectures
 ![IMG_3975](https://user-images.githubusercontent.com/6280553/145440323-c2a73a8d-ac99-4f1c-a4cd-81ad93411a64.jpg)
